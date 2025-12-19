@@ -4,9 +4,17 @@ use App\Http\Controllers\LocationController;
 use App\Http\Controllers\SubscriptionController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
+Route::get('/location', function () {
     return view('location');
 });
+
+Route::get('/', function () {
+    return view('form');
+});
+
+Route::view('/form', 'form')->name('form');
+
+Route::view('/subscribes', 'subscribes')->name('subscribes');
 
 Route::get('/provinces', [LocationController::class, 'provinces']);
 Route::get('/cities/{province}', [LocationController::class, 'cities']);

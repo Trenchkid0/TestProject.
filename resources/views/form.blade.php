@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+{{-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -6,8 +6,8 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Document</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-</head>
-<body>
+</head> --}}
+<x-app-layout>
    <div class="min-h-screen flex items-center justify-center bg-gray-100">
     <div class="w-full max-w-md bg-white rounded-xl shadow-lg p-6">
         <h2 class="text-lg font-semibold text-gray-800 mb-6 text-center">
@@ -117,5 +117,4 @@
     });
 </script>
 
-</body>
-</html>
+</x-app-layout>

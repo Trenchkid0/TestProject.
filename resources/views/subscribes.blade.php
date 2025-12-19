@@ -1,14 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Email Subscription</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-</head>
-<body class="bg-gradient-to-br from-purple-50 via-blue-50 to-pink-50 min-h-screen flex items-center justify-center p-4">
 
-<div class="w-full max-w-md">
+<x-app-layout >
+
+<div class="min-h-screen flex items-center justify-center bg-gray-100">
     <div class="bg-white rounded-xl shadow-xl overflow-hidden">
         
         <div class="bg-blue-600 p-8 text-center">
@@ -76,5 +69,4 @@
     </div>
 </div>
 
-</body>
-</html>
+</x-app-layout>
