@@ -3,7 +3,7 @@
 
 <div class="min-h-screen flex items-center justify-center bg-gray-100">
     <div class="bg-white rounded-xl shadow-xl overflow-hidden">
-        
+
         <div class="bg-blue-600 p-8 text-center">
             <div class="w-16 h-16 bg-white rounded-full mx-auto mb-4 flex items-center justify-center shadow-lg">
                 <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
